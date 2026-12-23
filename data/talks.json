@@ -1,0 +1,25 @@
+{
+  "page_title": "CHERRY TALKS",
+  "page_subtitle": "스윗 하트, 잠깐 나랑 이야기할래?",
+  "gem_image": "/uploads/shake-gem.png",
+  "scenes": [
+    {
+      "image": "/uploads/talk-01.webp",
+      "alt": "분홍빛 방에서 손을 흔들며 방문자를 반기는 체리",
+      "speaker": "Cherry Blair",
+      "dialogue": "어머, 나를 보러 온 거야? 마침 네 생각을 하고 있었는데. 어서 이리 와!"
+    },
+    {
+      "image": "/uploads/talk-02.webp",
+      "alt": "장미가 만발한 테라스에서 딸기 쉐이크를 건네는 체리",
+      "speaker": "Cherry Blair",
+      "dialogue": "딸기 쉐이크 좋아해? 나는 정말 좋아해. 자, 한 모금 마셔 봐. 너한테도 특별히 나눠 줄게."
+    },
+    {
+      "image": "/uploads/talk-03.webp",
+      "alt": "핑크 드레스를 입고 샹들리에 아래에서 다정한 미소와 하트를 전하는 체리",
+      "speaker": "Cherry Blair",
+      "dialogue": "오늘도 충분히 사랑스러웠다는 거, 잊지 마. 내 눈에는 네가 누구보다 반짝이니까."
+    }
+  ]
+}

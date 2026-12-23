@@ -1,0 +1,123 @@
+media:
+  input: uploads
+  output: /uploads
+content:
+- name: home
+  label: 01 HOME · 표지
+  type: file
+  path: data/home.json
+  format: json
+  fields:
+  - {name: site_name, label: 홈페이지 이름, type: string, required: true}
+  - {name: title_first, label: 제목 첫 부분, type: string, required: true}
+  - {name: title_second, label: 제목 둘째 부분, type: string}
+  - {name: greeting, label: 메인 인사 문구, type: string}
+  - {name: cover_image, label: 표지 일러스트, type: image, required: true}
+  - {name: cover_alt, label: 이미지 설명, type: string}
+  - {name: gem_image, label: 체리 보석, type: image, required: true}
+- name: about
+  label: 02 ABOUT CHERRY · 프로필
+  type: file
+  path: data/about.json
+  format: json
+  fields:
+  - {name: page_title, label: 페이지 제목, type: string, required: true}
+  - {name: page_subtitle, label: 페이지 부제목, type: string}
+  - {name: profile_image, label: 대표 일러스트, type: image, required: true}
+  - {name: profile_alt, label: 이미지 설명, type: string}
+  - {name: gem_image, label: 리본 보석, type: image, required: true}
+  - {name: name_en, label: 영문 이름, type: string}
+  - {name: name_ko, label: 한글 이름, type: string}
+  - {name: age, label: 나이, type: string}
+  - {name: birthday, label: 생일, type: string}
+  - {name: height, label: 키, type: string}
+  - {name: signature_color, label: 시그니처 컬러, type: string}
+  - {name: intro_heading, label: 소개 제목, type: string}
+  - {name: intro, label: 소개 문구, type: text}
+  - {name: personality_heading, label: 성격 제목, type: string}
+  - {name: personality, label: 성격, type: text}
+  - {name: love_heading, label: 좋아하는 것 제목, type: string}
+  - {name: love, label: 좋아하는 것 (한 줄에 하나씩), type: text}
+  - {name: hate_heading, label: 싫어하는 것 제목, type: string}
+  - {name: hate, label: 싫어하는 것 (한 줄에 하나씩), type: text}
+  - {name: hobby_heading, label: 취미 및 특징 제목, type: string}
+  - {name: hobby, label: 취미 및 특징 (한 줄에 하나씩), type: text}
+  - {name: scent_heading, label: 시그니처 향 제목, type: string}
+  - {name: scent, label: 시그니처 향, type: text}
+  - {name: quote, label: 마지막 인사 영문, type: string}
+  - {name: quote_ko, label: 마지막 인사 한글, type: string}
+- name: wardrobe
+  label: 03 WARDROBE · 프롬프트
+  type: file
+  path: data/wardrobe.json
+  format: json
+  fields:
+  - {name: page_title, label: 페이지 제목, type: string, required: true}
+  - {name: page_subtitle, label: 페이지 부제목, type: string}
+  - {name: gem_image, label: 핸드백 보석, type: image, required: true}
+  - {name: appearance_heading, label: 기본 외형 제목, type: string}
+  - {name: appearance_image, label: 기본 외형 일러스트, type: image, required: true}
+  - {name: appearance_alt, label: 이미지 설명, type: string}
+  - {name: appearance_prompt, label: 기본 외형 프롬프트, type: text}
+  - {name: common_negative, label: 공통 네거티브 프롬프트, type: text}
+  - {name: collection_heading, label: 의상 컬렉션 제목, type: string}
+  - name: outfits
+    label: 의상 추가 / 수정 / 정렬
+    type: object
+    list: true
+    fields:
+    - {name: number, label: 의상 넘버, type: string, required: true}
+    - {name: name, label: 의상 이름, type: string, required: true}
+    - {name: image, label: 의상 일러스트, type: image, required: true}
+    - {name: alt, label: 이미지 설명, type: string}
+    - {name: prompt, label: 의상 프롬프트, type: text, required: true}
+    - {name: negative, label: 의상 전용 네거티브, type: text}
+- name: talks
+  label: 04 CHERRY TALKS · 체리의 이야기
+  type: file
+  path: data/talks.json
+  format: json
+  fields:
+  - {name: page_title, label: 페이지 제목, type: string, required: true}
+  - {name: page_subtitle, label: 페이지 부제목, type: string}
+  - {name: gem_image, label: 딸기 쉐이크 보석, type: image, required: true}
+  - name: scenes
+    label: 새로운 이야기 추가 / 수정 / 정렬
+    type: object
+    list: true
+    fields:
+    - {name: image, label: 일러스트, type: image, required: true}
+    - {name: alt, label: 이미지 설명, type: string}
+    - {name: speaker, label: 말하는 사람, type: string}
+    - {name: dialogue, label: 대사, type: text, required: true}
+- name: friends
+  label: 05 CHERRY'S CIRCLE · 친구 링크
+  type: file
+  path: data/friends.json
+  format: json
+  fields:
+  - {name: page_title, label: 페이지 제목, type: string, required: true}
+  - {name: page_subtitle, label: 페이지 부제목, type: string}
+  - {name: gem_image, label: 리본 보석, type: image, required: true}
+  - name: friends
+    label: 친구 추가 / 수정 / 정렬
+    type: object
+    list: true
+    fields:
+    - {name: name, label: 닉네임, type: string, required: true}
+    - {name: url, label: 홈페이지 URL (https://), type: string, required: true}
+    - {name: image, label: 친구의 대표 사진, type: image, required: true}
+    - {name: alt, label: 이미지 설명, type: string}
+- name: epilogue
+  label: 06 EPILOGUE · 마지막 인사
+  type: file
+  path: data/epilogue.json
+  format: json
+  fields:
+  - {name: page_title, label: 페이지 이름, type: string, required: true}
+  - {name: title, label: 엔딩 제목, type: string, required: true}
+  - {name: message, label: 체리의 작별 인사, type: text}
+  - {name: cover_image, label: 엔딩 일러스트, type: image, required: true}
+  - {name: cover_alt, label: 이미지 설명, type: string}
+  - {name: gem_image, label: 엔딩 보석, type: image, required: true}
+  - {name: back_home_label, label: 홈 이동 버튼 문구, type: string, required: true}

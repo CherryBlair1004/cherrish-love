@@ -1,0 +1,25 @@
+{
+  "page_title": "CHERRY'S CIRCLE",
+  "page_subtitle": "나의 사랑스럽고 소중한 친구들.",
+  "gem_image": "/uploads/ribbon-gem.png",
+  "friends": [
+    {
+      "name": "유에",
+      "url": "https://yue0x0.github.io/profile/",
+      "image": "/uploads/friend-yue.webp",
+      "alt": "유에의 대표 일러스트"
+    },
+    {
+      "name": "S",
+      "url": "https://dearsevero.luv3r.me/",
+      "image": "/uploads/friend-s.webp",
+      "alt": "S의 대표 일러스트"
+    },
+    {
+      "name": "코르티솔",
+      "url": "https://c0rt1s0ll.github.io/c0RT1S0ll_/",
+      "image": "/uploads/friend-cortisol.webp",
+      "alt": "코르티솔의 대표 일러스트"
+    }
+  ]
+}

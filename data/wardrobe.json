@@ -1,0 +1,109 @@
+{
+  "page_title": "WARDROBE",
+  "page_subtitle": "체리의 사랑스러운 옷장",
+  "gem_image": "/uploads/bag-gem.png",
+  "appearance_heading": "Cherry Blair",
+  "appearance_image": "/uploads/cherry-appearance.webp",
+  "appearance_alt": "핑크 트위드 의상과 하트 장신구를 착용한 체리 블레어의 기본 외형",
+  "appearance_prompt": "girl, solo, adult woman, 19 years old, extremely beautiful woman, ethereal beauty, doll-like face, slender body, slim waist, long slender legs, porcelain skin, big breast, pastel pink hair, strawberry milk pink hair, waist-length hair, soft straight hair, slightly curled hair ends, wispy bangs, see-through bangs, pale blue gray eyes, tareme, downturned eyes, half-lidded eyes, subtle eye highlights, long delicate eyelashes, natural aegyo-sal, delicate facial features, plump lips, glossy pale pink lips, subtle pink blush, calm expression, angelic appearance",
+  "common_negative": "no bangs, revealed forehead, center parted bangs, parted bangs, swept bangs, hairstyle with the center forehead exposed, middle part hairstyle",
+  "collection_heading": "Outfit Collection",
+  "outfits": [
+    {
+      "number": "01",
+      "name": "SIGNATURE CHERRY",
+      "image": "/uploads/outfit-01.webp",
+      "alt": "체리 블레어의 SIGNATURE CHERRY 의상",
+      "prompt": "white fitted camisole, pastel pink cropped tweed jacket, pearl buttons, pearl necklace, heart-shaped pink gemstone earrings, pink ribbon brooch, gold wristwatch, delicate gold rings, pastel pink pleated mini skirt, white leather belt, heart-shaped gold belt buckle, pink heart charm waist chain, white knee-high socks, pink platform mary jane shoes",
+      "negative": ""
+    },
+    {
+      "number": "02",
+      "name": "PINK HEIRESS",
+      "image": "/uploads/outfit-02.webp",
+      "alt": "체리 블레어의 PINK HEIRESS 의상",
+      "prompt": "white peter pan collar blouse, baby pink short-sleeved tweed jacket, pearl buttons, pink satin neck ribbon, pearl drop earrings, pearl bracelet, thin gold rings, high-waisted pink tweed A-line mini skirt, pearl chain belt, heart-shaped waist charm, white lace ankle socks, cream and pink mary jane shoes",
+      "negative": ""
+    },
+    {
+      "number": "03",
+      "name": "ROSE PRIVILEGE",
+      "image": "/uploads/outfit-03.webp",
+      "alt": "체리 블레어의 ROSE PRIVILEGE 의상",
+      "prompt": "ivory silk blouse, black satin bow collar, rose pink cropped tweed blazer, gold buttons, layered pearl necklace, gold heart earrings, gold wristwatch, delicate gold rings, high-waisted rose pink tweed shorts, black leather belt, gold heart-shaped belt buckle, pearl waist chain, white ankle socks, black and pink slingback heels",
+      "negative": ""
+    },
+    {
+      "number": "04",
+      "name": "SNOW CHERRY",
+      "image": "/uploads/outfit-04.webp",
+      "alt": "체리 블레어의 SNOW CHERRY 의상",
+      "prompt": "white cashmere turtleneck, baby pink tweed winter coat, fluffy white fur collar, pearl buttons, white fur earmuffs, pink gemstone earrings, pearl brooch, white leather gloves, pastel pink tweed mini skirt, delicate pearl waist belt, white knitted thigh-high socks, pink fur-trimmed ankle boots",
+      "negative": ""
+    },
+    {
+      "number": "05",
+      "name": "CHERRY BALLET",
+      "image": "/uploads/outfit-05.webp",
+      "alt": "체리 블레어의 CHERRY BALLET 의상",
+      "prompt": "white lace-trimmed camisole, baby pink wrap cardigan, long fitted sleeves, satin ribbon closure, oversized pink hair bow, pearl choker, delicate pearl earrings, pink ribbon bracelet, layered blush pink chiffon skirt, satin ribbon waist belt, dangling pearl charms, white lace ankle socks, pink ballet flats, satin ankle ribbons",
+      "negative": ""
+    },
+    {
+      "number": "06",
+      "name": "PRIVATE TENNIS CLUB",
+      "image": "/uploads/outfit-06.webp",
+      "alt": "체리 블레어의 PRIVATE TENNIS CLUB 의상",
+      "prompt": "white fitted polo shirt, pastel pink sleeveless knitted sweater vest, pink striped collar, pink sun visor, small pearl earrings, gold heart pendant, pink terry wristbands, white and pink pleated tennis skirt, pink striped waistband, heart-shaped waist charm, white crew socks, pink and white tennis sneakers",
+      "negative": ""
+    },
+    {
+      "number": "07",
+      "name": "PROM QUEEN",
+      "image": "/uploads/outfit-07.webp",
+      "alt": "체리 블레어의 PROM QUEEN 의상",
+      "prompt": "blush pink satin sweetheart bodice, off-shoulder chiffon sleeves, delicate rose embroidery, crystal tiara, pink diamond necklace, heart-shaped crystal earrings, pink rose wrist corsage, pearl bracelet, flowing pink satin A-line skirt, crystal waist belt, cascading satin ribbons, pink crystal ankle-strap heels",
+      "negative": ""
+    },
+    {
+      "number": "08",
+      "name": "STRAWBERRY PARFAIT",
+      "image": "/uploads/outfit-08.webp",
+      "alt": "체리 블레어의 STRAWBERRY PARFAIT 의상",
+      "prompt": "white puff-sleeved blouse, strawberry pink fitted bodice, white lace trim, strawberry embroidery, pink satin bonnet, strawberry-shaped earrings, pearl necklace, strawberry charm bracelet, delicate gold rings, layered pink bell-shaped skirt, white lace apron, oversized pink waist bow, strawberry waist charms, white lace knee-high socks, pink ribbon mary jane shoes",
+      "negative": ""
+    },
+    {
+      "number": "09",
+      "name": "BEAUTY SLEEP",
+      "image": "/uploads/outfit-09.webp",
+      "alt": "체리 블레어의 BEAUTY SLEEP 의상",
+      "prompt": "baby pink silk pajama shirt, white piping, pearl buttons, delicate lace cuffs, pink heart-shaped sleep mask on head, satin hair scrunchie, tiny heart earrings, delicate pearl bracelet, matching pink silk pajama shorts, satin ribbon waistband, white lace hem, fluffy pink heart slippers",
+      "negative": ""
+    },
+    {
+      "number": "10",
+      "name": "CHERRY PICNIC",
+      "image": "/uploads/outfit-10.webp",
+      "alt": "체리 블레어의 CHERRY PICNIC 의상",
+      "prompt": "white puff-sleeved blouse, pink gingham fitted bustier, sweetheart neckline, straw hat with pink satin ribbon, strawberry earrings, delicate gold necklace, pink beaded bracelets, pink gingham flared skirt, white lace hem, oversized satin waist bow, cherry-shaped waist charm, white ankle socks, pink ribbon espadrilles",
+      "negative": ""
+    },
+    {
+      "number": "11",
+      "name": "BARBIE CEO",
+      "image": "/uploads/outfit-11.webp",
+      "alt": "체리 블레어의 BARBIE CEO 의상",
+      "prompt": "white silk blouse, candy pink cropped tailored blazer, gold buttons, heart-shaped gold lapel pin, pink gemstone earrings, gold chain necklace, gold wristwatch, stacked gold rings, high-waisted candy pink tailored shorts, white leather belt, gold heart-shaped buckle, decorative gold waist chain, white platform ankle boots",
+      "negative": ""
+    },
+    {
+      "number": "12",
+      "name": "CHERRY CHEER CLUB",
+      "image": "/uploads/outfit-12.webp",
+      "alt": "체리 블레어의 CHERRY CHEER CLUB 의상",
+      "prompt": "white fitted cheerleader top, baby pink varsity jacket, white striped ribbed cuffs, embroidered heart patch, oversized pink satin hair bow, gold heart earrings, delicate pearl necklace, pink beaded bracelets, white and pink pleated cheerleader skirt, pink striped waistband, decorative satin waist ribbon, white knee-high athletic socks, pink and white platform sneakers",
+      "negative": ""
+    }
+  ]
+}
